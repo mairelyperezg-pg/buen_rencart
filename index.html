@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bueno Rent Car - Inicio</title>
+    
+    <meta name="description" content="Encuentra los mejores vehículos nuevos y usados en Bueno Rent Car. Calidad y confianza en tu próxima compra.">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow-sm">
+            <div class="container-fluid">
+                
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="Recurso/logo.jpeg" alt="Logo Bueno Rent Car" style="height: 90px;" class="me-2 rounded-circle">
+                    <span class="fw-bold">BUENO RENT CAR</span>
+                    <i class="fas fa-car ms-2"></i>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="vehiculos.html">Vehículos</a>
+                        </li>
+                    </ul>
+                    
+                    <div class="navbar-nav ms-lg-3">
+                        <a class="nav-link" href="#" id="cartIcon" aria-label="Ver carrito de compras">
+                            <i class="fas fa-shopping-cart fs-5"></i>
+                            <span id="cartCount" class="badge rounded-pill bg-danger ms-1">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="inicio" class="hero-section d-flex align-items-center text-center text-white">
+            <div class="container">
+                <h1 class="display-3 fw-bold">Bienvenido a Bueno Rent Car</h1>
+                <p class="lead fs-4">Tu socio de confianza para encontrar el vehículo perfecto.</p>
+            </div>
+        </section>
+
+        <section id="beneficios" class="container my-5">
+            <h2 class="text-center mb-5">¿Por Qué Elegirnos?</h2>
+            <div class="row text-center">
+                
+                <div class="col-md-4">
+                    <div class="fa-stack fa-3x text-primary mb-3">
+                        <i class="fas fa-circle fa-stack-2x"></i>
+                        <i class="fas fa-hand-holding-dollar fa-stack-1x fa-inverse"></i>
+                    </div>
+                    <h3 class="h5">Los Mejores Precios</h3>
+                    <p class="text-muted">Garantizamos las tarifas más competitivas del mercado.</p>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="fa-stack fa-3x text-primary mb-3">
+                        <i class="fas fa-circle fa-stack-2x"></i>
+                        <i class="fas fa-shield-halved fa-stack-1x fa-inverse"></i>
+                    </div>
+                    <h3 class="h5">Calidad Garantizada</h3>
+                    <p class="text-muted">Nuestra flota pasa por inspecciones rigurosas para tu seguridad.</p>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="fa-stack fa-3x text-primary mb-3">
+                        <i class="fas fa-circle fa-stack-2x"></i>
+                        <i class="fas fa-headset fa-stack-1x fa-inverse"></i>
+                    </div>
+                    <h3 class="h5">Soporte 24/7</h3>
+                    <p class="text-muted">Estamos aquí para ayudarte en cualquier momento del día.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="destacados" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-4">Vehículos Destacados</h2>
+                
+                <div id="featuredLoadingSpinner" class="text-center">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Cargando...</span>
+                    </div>
+                </div>
+
+                <div id="featuredVehiclesContainer" class="row">
+                    </div>
+
+                <div class="text-center mt-5">
+                    <a href="vehiculos.html" class="btn btn-danger btn-lg">
+                        Ver Catálogo Completo <i class="fas fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+  <section id="contacto" class="container my-5">
+            <h2 class="text-center mb-5">Ponte en Contacto</h2>
+            <div class="row g-5">
+                
+                <div class="col-lg-6">
+                    <h3>Información de Contacto</h3>
+                    <p class="lead text-muted">Estamos aquí para ayudarte. Llámanos, envíanos un correo o visítanos en nuestra oficina.</p>
+                    <ul class="list-unstyled">
+                        <li class="d-flex align-items-center mb-3">
+                            <i class="fas fa-map-marker-alt fa-2x text-primary me-3"></i>
+                            <div>
+                                <strong>Dirección:</strong><br>
+                                Av. Principal 123, Santo Domingo, Rep. Dom.
+                            </div>
+                        </li>
+                        <li class="d-flex align-items-center mb-3">
+                            <i class="fas fa-phone fa-2x text-primary me-3"></i>
+                            <div>
+                                <strong>Teléfono:</strong><br>
+                                (809) 555-1234
+                            </div>
+                        </li>
+                        <li class="d-flex align-items-center mb-3">
+                            <i class="fas fa-envelope fa-2x text-primary me-3"></i>
+                            <div>
+                                <strong>Email:</strong><br>
+                                info@buenorentcar.com
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="mt-4 rounded" style="height: 250px; background-color: #e9ecef; display: flex; align-items: center; justify-content: center; color: #6c757d; font-style: italic;">
+                        (Aquí puedes insertar un mapa de Google Maps)
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <h3>Envíanos un Mensaje</h3>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="contactName" class="form-label">Tu Nombre</label>
+                            <input type="text" class="form-control" id="contactName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">Tu Correo Electrónico</label>
+                            <input type="email" class="form-control" id="contactEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactSubject" class="form-label">Asunto</label>
+                            <input type="text" class="form-control" id="contactSubject">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactMessage" class="form-label">Tu Mensaje</label>
+                            <textarea class="form-control" id="contactMessage" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 btn-lg">Enviar Mensaje</button>
+                    </form>
+                </div>
+    
+            </div>
+        </section>
+    <footer class="bg-dark text-white text-center p-4 mt-auto">
+        <div class="container">
+            <p>&copy; 2025 Bueno Rent Car. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="detailsModal" tabindex="-1" aria-labelledby="detailsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="detailsModalLabel">Detalles del Vehículo</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img id="modalImage" src="" alt="Imagen del vehículo" class="img-fluid rounded">
+                        </div>
+                        <div class="col-md-6">
+                            <h3 id="modalTitle"></h3>
+                            <p id="modalDescription"></p>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item" id="modalCategory"></li>
+                                <li class="list-group-item" id="modalType"></li>
+                                <li class="list-group-item fw-bold" id="modalPrice"></li>
+                            </ul>
+                            <hr>
+                            <div class="d-flex align-items-center">
+                                <label for="quantityInput" class="form-label me-2 mb-0">Cantidad:</label>
+                                <input type="number" class="form-control" id="quantityInput" value="1" min="1" max="10" style="width: 80px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-danger" id="addToCartBtn">
+                        <i class="fas fa-cart-plus me-1"></i> Añadir al Carrito
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="cartModalLabel">Tu Carrito de Compras</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="cartItems">
+                        <p>Tu carrito está vacío.</p>
+                    </div>
+                </div>
+                <div class="modal-footer d-flex justify-content-between">
+                    <div>
+                        <strong>Total: <span id="cartTotal" class="text-success">$0.00</span></strong>
+                    </div>
+                    <div>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Seguir Viendo</button>
+                        <button type="button" class="btn btn-primary" id="checkoutBtn">
+                            Pagar <i class="fas fa-credit-card ms-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="paymentModal" tabindex="-1" aria-labelledby="paymentModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="paymentModalLabel">Procesar Pago</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="paymentForm">
+                        <div class="mb-3">
+                            <label for="paymentName" class="form-label">Nombre en la Tarjeta</label>
+                            <input type="text" class="form-control" id="paymentName" placeholder="Juan Pérez" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="paymentCard" class="form-label">Número de Tarjeta</label>
+                            <input type="text" class="form-control" id="paymentCard" placeholder="4000 1234 5678 9010" required>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="paymentExpiry" class="form-label">Expiración (MM/AA)</label>
+                                <input type="text" class="form-control" id="paymentExpiry" placeholder="12/26" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="paymentCVC" class="form-label">CVC</label>
+                                <input type="text" class="form-control" id="paymentCVC" placeholder="123" required>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success" id="processPaymentBtn">
+                        <i class="fas fa-lock me-1"></i> Procesar Pago
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="filterModal" tabindex="-1" aria-labelledby="filterModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="filterModalLabel">Filtrar Vehículos</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h6 class="border-bottom pb-2 mb-3">Categoría</h6>
+                    <div id="filterCategories">
+                        <p class="text-muted small">Cargando...</p>
+                    </div>
+                    <h6 class="border-bottom pb-2 mb-3 mt-4">Marca</h6>
+                    <div id="filterBrands">
+                        <p class="text-muted small">Cargando...</p>
+                    </div>
+                    <h6 class="border-bottom pb-2 mb-3 mt-4">Rango de Precio</h6>
+                    <div class="row g-2">
+                        <div class="col">
+                            <label for="minPriceInput" class="form-label small">Precio Mínimo</label>
+                            <input type="number" class="form-control" id="minPriceInput" placeholder="0">
+                        </div>
+                        <div class="col">
+                            <label for="maxPriceInput" class="form-label small">Precio Máximo</label>
+                            <input type="number" class="form-control" id="maxPriceInput" placeholder="Sin límite">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer d-flex justify-content-between">
+                    <button type="button" class="btn btn-outline-secondary" id="resetFilterBtn">Limpiar Filtros</button>
+                    <button type="button" class="btn btn-primary" id="applyFilterBtn">Aplicar Filtros</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

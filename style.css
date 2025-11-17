@@ -1,0 +1,226 @@
+/* ============================================= */
+/* ESTILOS GENERALES Y ACCESIBILIDAD */
+/* ============================================= */
+
+/*
+  Usamos 'display: flex' en el body para asegurar que el footer
+  se mantenga al fondo, incluso en páginas con poco contenido.
+  'min-height: 100vh' hace que el body ocupe al menos toda la altura de la pantalla.
+*/
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-top: 56px; /* Ajuste para la navbar fija */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* Aseguramos que 'main' crezca para ocupar el espacio disponible,
+  empujando el footer hacia abajo.
+*/
+main {
+    flex-grow: 1;
+}
+
+/* ============================================= */
+/* HEADER Y NAVEGACIÓN */
+/* ============================================= */
+.navbar-brand .logo-placeholder {
+    width: 40px;
+    height: 40px;
+    background-color: #e9ecef; /* Color gris para el placeholder */
+    border: 2px dashed #6c757d;
+    border-radius: 50%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.navbar-brand .fa-car {
+    color: #ffffff; /* Color blanco */
+}
+
+.header-background-image {
+    background-image: url('https://t4.ftcdn.net/jpg/02/82/00/75/360_F_282007508_wdCUP7hUMNK1Cuzj7XmOcFmzyzJ0Nnp9.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 50vh; /* 50% de la altura del viewport */
+    margin-top: 56px; /* Empuja la imagen debajo de la navbar */
+}
+/* ============================================= */
+/* ESTILOS PÁGINA DE INICIO (HOME) */
+/* ============================================= */
+
+/*
+  Restauramos el estilo de la imagen de fondo 
+  que solo se usa en index.html
+*/
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://t4.ftcdn.net/jpg/02/82/00/75/360_F_282007508_wdCUP7hUMNK1Cuzj7XmOcFmzyzJ0Nnp9.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 60vh; /* 60% de la altura de la pantalla */
+    margin-top: 56px; /* Ajuste para la navbar fija */
+}
+
+/* Estilos para los íconos de "Beneficios".
+  Usamos 'fa-stack' de Font Awesome para poner
+  un ícono blanco sobre un círculo de color.
+*/
+#beneficios .fa-stack {
+    transition: transform 0.3s ease;
+}
+
+#beneficios .col-md-4:hover .fa-stack {
+    transform: scale(1.1); /* Efecto de zoom al pasar el mouse */
+}
+
+/* ============================================= */
+/* TARJETAS DE VEHÍCULOS (CARDS) */
+/* ============================================= */
+#productsContainer .card {
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    border: none;
+}
+
+#productsContainer .card:hover {
+    transform: translateY(-5px); /* Eleva la tarjeta al hacer hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Establecemos una altura fija para la imagen y usamos 'object-fit: cover'
+  para que todas las imágenes se vean uniformes sin distorsionarse.
+*/
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/*
+  Usamos Flexbox en 'card-body' para:
+  1. Ocupar todo el alto restante ('h-100').
+  2. Organizar el contenido verticalmente ('flex-column').
+  3. Empujar el botón al fondo ('mt-auto' en el botón).
+*/
+.card-body {
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Necesario para que 'h-100' en la tarjeta funcione */
+}
+
+/*
+  Fijamos la altura del título y la descripción para alinear 
+  los botones, incluso si el texto varía.
+  'overflow: hidden' oculta el texto que no cabe.
+*/
+.card-title {
+    height: 48px; /* Espacio para aprox. 2 líneas */
+    overflow: hidden;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.card-text.category,
+.card-text.type {
+    height: 24px; /* Espacio para 1 línea */
+    overflow: hidden;
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.card-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--bs-primary);
+    margin-bottom: 1rem;
+}
+
+/* 'mt-auto' empuja el botón al final del 'card-body' (que es flex)
+*/
+.card-body .btn {
+    margin-top: auto;
+}
+
+
+/* ============================================= */
+/* CARRITO Y ANIMACIONES */
+/* ============================================= */
+
+/*
+  Animación 'pulse' para el contador del carrito.
+  Se aplica cuando se añade un item.
+*/
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7);
+    }
+    70% {
+        transform: scale(1.2);
+        box-shadow: 0 0 0 10px rgba(220, 53, 69, 0);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.pulse {
+    animation: pulse 0.5s ease;
+}
+
+/* Estilos para los items dentro del modal del carrito */
+.cart-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e9ecef;
+    padding-bottom: 1rem;
+}
+
+.cart-item-logo {
+    width: 30px; /* Logo pequeño de la marca */
+    height: 30px;
+    object-fit: contain;
+    margin-right: 10px;
+}
+
+.cart-item-img {
+    width: 100px; /* Imagen del vehículo */
+    height: 75px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+
+.cart-item-details {
+    flex-grow: 1;
+}
+
+.cart-item-details h6 {
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}
+
+.cart-item-price {
+    font-weight: 600;
+    color: #28a745; /* Verde para el precio */
+    min-width: 100px;
+    text-align: right;
+}
+
+/* ============================================= */
+/* SPINNER DE CARGA */
+/* ============================================= */
+#loadingSpinner {
+    margin-top: 50px;
+    font-size: 1.2rem;
+    color: #6c757d;
+}
+
+#loadingSpinner .spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
